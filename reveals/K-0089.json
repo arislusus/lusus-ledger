@@ -1,0 +1,6 @@
+{
+ "seq": 1132,
+ "item": "K-0089",
+ "leaf": "b5854610296decd22eaf1c46ba2458f48b5ef1708ed1df2d52567fce4f7d68ec",
+ "payload": "{\"basis\":\"F-003495\",\"decided_at\":\"2026-12-20\",\"event_key\":null,\"id\":\"K-0089\",\"item\":\"K-0089\",\"j_id\":null,\"margin\":null,\"mech\":null,\"note\":\"对美份额 10.3%，不低于 8%，「执法收紧」没有出现。与 TH-0007 同一读数（审计/2026-12-25-到期审计.md）\",\"power\":\"低\",\"result\":\"触发\",\"review_on\":null,\"salt\":\"a429b48867dcb5cf4fe77c390a83d2c5\",\"settled_at\":\"2026-12-25\",\"side\":\"对手\",\"th_id\":\"TH-0010\",\"type\":\"K\",\"v\":1,\"verdict\":\"对手被推翻\",\"what\":null,\"why\":null}"
+}

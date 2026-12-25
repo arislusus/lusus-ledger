@@ -1,0 +1,6 @@
+{
+ "seq": 774,
+ "item": "FC:TH-0246:冷读者:2026-12-01:0.48#1",
+ "leaf": "ef10cde7d407c621c78a6eb78537d99bbcc05c02f3e8743641b4f9b6ccdcf65b",
+ "payload": "{\"at\":\"2026-12-01\",\"interim_seen\":0,\"item\":\"FC:TH-0246:冷读者:2026-12-01:0.48#1\",\"note\":\"sonnet\",\"p_pass\":0.48,\"salt\":\"ab170d44d0d3ac0e28ba18c51a27c0d6\",\"src\":\"冷读者\",\"th_id\":\"TH-0246\",\"type\":\"FC\",\"v\":1}"
+}

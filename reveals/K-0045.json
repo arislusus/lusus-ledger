@@ -1,0 +1,6 @@
+{
+ "seq": 708,
+ "item": "K-0045",
+ "leaf": "0f4ef8766c926c99b6abdce24e99fa21222c875a9b9f490ead87ee97f8764ec3",
+ "payload": "{\"basis\":null,\"decided_at\":\"2026-11-27\",\"event_key\":null,\"id\":\"K-0045\",\"item\":\"K-0045\",\"j_id\":null,\"margin\":null,\"mech\":null,\"note\":\"对立假说机制（存量兑换承载限速断裂）被第 1 轮外部质询 K1 推翻；66% 门槛约等于同季均值、判别力弱（PL-5）（2026-11-22-大摩2027中国展望-低通胀 质询-r1.md）\",\"power\":null,\"result\":\"对象消失\",\"review_on\":null,\"salt\":\"d18aabf93aa7e5b3a83ed57f94bd7fb8\",\"settled_at\":\"2026-11-27\",\"side\":\"对手\",\"th_id\":\"TH-0232\",\"type\":\"K\",\"v\":1,\"verdict\":\"不计\",\"what\":\"研究复核\",\"why\":\"机制错\"}"
+}

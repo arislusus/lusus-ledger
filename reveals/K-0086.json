@@ -1,0 +1,6 @@
+{
+ "seq": 1129,
+ "item": "K-0086",
+ "leaf": "5c9aa6e3afe30b7196ca4a3ea17da394f9622f14e9f24319bf6ecc7b31321299",
+ "payload": "{\"basis\":\"F-003493\",\"decided_at\":\"2026-12-08\",\"event_key\":null,\"id\":\"K-0086\",\"item\":\"K-0086\",\"j_id\":null,\"margin\":null,\"mech\":null,\"note\":\"出口同比 35.2%、30.2%，都高于 15%；但美元指数 11-30 收 104.39，高于 102，推翻条件不全。对手自己的成立条件（出口跌破 10%）也没出现（审计/2026-12-25-到期审计.md）\",\"power\":\"低\",\"result\":\"未触发\",\"review_on\":null,\"salt\":\"dd2b2a0e66fb868783e0e9ed5ea79a7f\",\"settled_at\":\"2026-12-25\",\"side\":\"对手\",\"th_id\":\"TH-0005\",\"type\":\"K\",\"v\":1,\"verdict\":\"对手存活\",\"what\":null,\"why\":null}"
+}

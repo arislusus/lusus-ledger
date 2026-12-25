@@ -1,0 +1,6 @@
+{
+ "seq": 1131,
+ "item": "K-0088",
+ "leaf": "37bb8387ba4fdfe926e4152bee830b067bdd75d250ec564c0505263a8f03eaf4",
+ "payload": "{\"basis\":\"F-003502\",\"decided_at\":\"2026-12-15\",\"event_key\":null,\"id\":\"K-0088\",\"item\":\"K-0088\",\"j_id\":null,\"margin\":null,\"mech\":null,\"note\":\"11 月汽车零售 −20.5% 加上年 −8.3% = −28.8%，低于 −21%，对立假说（居民资产负债表收缩）的读数兑现。处置已并入 TH-0016 的结算（审计/2026-12-25-到期审计.md）\",\"power\":\"中\",\"result\":\"未触发\",\"review_on\":null,\"salt\":\"3a531a81eb14f62c3edb137b1202ee05\",\"settled_at\":\"2026-12-25\",\"side\":\"对手\",\"th_id\":\"TH-0019\",\"type\":\"K\",\"v\":1,\"verdict\":\"对手存活\",\"what\":null,\"why\":null}"
+}

@@ -1,0 +1,6 @@
+{
+ "seq": 619,
+ "item": "FC:TH-0219:冷读:2026-11-22:0.77#1",
+ "leaf": "49a6a86f038d7a870d589fb343d5f21591fead87f13bc8e78e236ae967ae64ec",
+ "payload": "{\"at\":\"2026-11-22\",\"interim_seen\":0,\"item\":\"FC:TH-0219:冷读:2026-11-22:0.77#1\",\"note\":\"Step 5 冷读 2 位平均：82% opus、72% sonnet\",\"p_pass\":0.77,\"salt\":\"f77c02495353ff6aefeb7eb7eb7aa417\",\"src\":\"冷读\",\"th_id\":\"TH-0219\",\"type\":\"FC\",\"v\":1}"
+}

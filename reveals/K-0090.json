@@ -1,0 +1,6 @@
+{
+ "seq": 1133,
+ "item": "K-0090",
+ "leaf": "3564daafa0f6570725dacf38c33ceb83316494abc6dcf98bbf9863d592e8b011",
+ "payload": "{\"basis\":\"F-003554\",\"decided_at\":\"2026-12-10\",\"event_key\":null,\"id\":\"K-0090\",\"item\":\"K-0090\",\"j_id\":null,\"margin\":null,\"mech\":null,\"note\":\"通稿不含提高赤字率，「主动加码」被推翻。与 TH-0174 同一份文本，不是两次独立命中（审计/2026-12-25-到期审计.md）\",\"power\":\"低\",\"result\":\"触发\",\"review_on\":null,\"salt\":\"ccd654ae7b83e623bd43a3da751d510a\",\"settled_at\":\"2026-12-25\",\"side\":\"对手\",\"th_id\":\"TH-0240\",\"type\":\"K\",\"v\":1,\"verdict\":\"对手被推翻\",\"what\":null,\"why\":null}"
+}

@@ -1,0 +1,6 @@
+{
+ "seq": 709,
+ "item": "K-0046",
+ "leaf": "1ddd0190ce59baad880d9740c50c9790df82c4db99935ee6c5ae7dbcab31540c",
+ "payload": "{\"basis\":null,\"decided_at\":\"2026-11-27\",\"event_key\":null,\"id\":\"K-0046\",\"item\":\"K-0046\",\"j_id\":null,\"margin\":null,\"mech\":null,\"note\":\"与第 2 轮所立 P-09 同源；P-09 因 K3 撤下（摩根士丹利原文企稳时点即 2H27，上半年读数分不出共识）；二线上半年读数改作 J-0199 / TH-0230 的中途检验点（2026-11-22-大摩2027中国展望-低通胀 质询-r2.md）\",\"power\":null,\"result\":\"对象消失\",\"review_on\":null,\"salt\":\"6713fc50d4926ba9bf3e7d8d93eb2e0f\",\"settled_at\":\"2026-11-27\",\"side\":\"对手\",\"th_id\":\"TH-0233\",\"type\":\"K\",\"v\":1,\"verdict\":\"不计\",\"what\":\"研究复核\",\"why\":\"口径缺陷\"}"
+}

@@ -1,0 +1,6 @@
+{
+ "seq": 1127,
+ "item": "K-0084",
+ "leaf": "0a072893272ae83c98db5a04e6b87fb50ffeca73d3dd6f2fc9676545a34213e3",
+ "payload": "{\"basis\":\"F-003553\",\"decided_at\":\"2026-12-15\",\"event_key\":null,\"id\":\"K-0084\",\"item\":\"K-0084\",\"j_id\":null,\"margin\":null,\"mech\":null,\"note\":\"工业增加值为正、PMI 没有连续三个月低于 48，「实质脱钩、本土去工业化」这一季没有出现。与 TH-0218、TH-0219 是同一组数，不另算证据（审计/2026-12-25-到期审计.md）\",\"power\":\"低\",\"result\":\"触发\",\"review_on\":null,\"salt\":\"737411803bdc0c7da677e2827d137bd9\",\"settled_at\":\"2026-12-25\",\"side\":\"对手\",\"th_id\":\"TH-0227\",\"type\":\"K\",\"v\":1,\"verdict\":\"对手被推翻\",\"what\":null,\"why\":null}"
+}

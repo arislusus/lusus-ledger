@@ -1,0 +1,6 @@
+{
+ "seq": 1126,
+ "item": "K-0083",
+ "leaf": "7671e0a6f2ab6022e8608d23b3cd47796ca8c6ab50abd71d5dc9e2cbb5ee93a9",
+ "payload": "{\"basis\":\"F-003533\",\"decided_at\":\"2026-11-30\",\"event_key\":null,\"id\":\"K-0083\",\"item\":\"K-0083\",\"j_id\":null,\"margin\":null,\"mech\":null,\"note\":\"10 月裂解 85.9、11 月 76.07，都不低于 75；11 月升水约 0.7，远低于 15，合取不成立。「同步回落则对手成立」的分支（裂解 <75 且升水 ≤8）也差 1 美元没到，两边都不执行。时序上升水先塌、柴油后松，不利于「柴油拉动原油」（审计/2026-12-25-到期审计.md）\",\"power\":\"低\",\"result\":\"未触发\",\"review_on\":null,\"salt\":\"c2f90dd4a2bcc8f2c9765bcf0acd82a2\",\"settled_at\":\"2026-12-25\",\"side\":\"对手\",\"th_id\":\"TH-0142\",\"type\":\"K\",\"v\":1,\"verdict\":\"对手存活\",\"what\":null,\"why\":null}"
+}

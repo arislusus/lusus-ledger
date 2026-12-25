@@ -1,0 +1,6 @@
+{
+ "seq": 1134,
+ "item": "K-0091",
+ "leaf": "81b5fbcbea923ab746e9a2943bab2d3644091c24d4d1c3f7f54ca77fd7c24d6b",
+ "payload": "{\"basis\":\"F-003557\",\"decided_at\":\"2026-12-17\",\"event_key\":null,\"id\":\"K-0091\",\"item\":\"K-0091\",\"j_id\":null,\"margin\":null,\"mech\":null,\"note\":\"Bank Rate 维持 4.00%、维持票 5 张，「保险共识很宽」被推翻。与 TH-0246 同一次投票（审计/2026-12-25-到期审计.md）\",\"power\":\"低\",\"result\":\"触发\",\"review_on\":null,\"salt\":\"fb947dbe64265f79cc1e34519f1baca6\",\"settled_at\":\"2026-12-25\",\"side\":\"对手\",\"th_id\":\"TH-0250\",\"type\":\"K\",\"v\":1,\"verdict\":\"对手被推翻\",\"what\":null,\"why\":null}"
+}
