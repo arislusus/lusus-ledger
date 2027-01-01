@@ -1,0 +1,6 @@
+{
+ "seq": 1,
+ "item": "J-0001",
+ "leaf": "34e1af950087d7b45445e29755a389c7ec66a4a256c0590256b2943c5402b363",
+ "payload": "{\"as_of\":\"2026-09-23\",\"confidence\":\"中高\",\"deps\":[\"F-000017\",\"F-000020\",\"F-000024\"],\"id\":\"J-0001\",\"item\":\"J-0001\",\"magnitude\":null,\"paradigm\":\"A 类周期性波动\",\"pricing\":\"不适用（范式判定，偏离表只覆盖 Step 3）\",\"ruling\":null,\"salt\":\"7c0ee420ab9e93b602bf6fe0e408a515\",\"status\":\"梗概\",\"step\":\"2\",\"tags\":{\"bet\":\"照旧\",\"domain\":\"中国\",\"driver\":\"市场\",\"event_key\":\"PBOC-汇率管理-2026Q4\",\"failure\":null,\"parent_j\":null},\"text\":\"本轮人民币升值属 A 类周期性波动：低估与顺差驱动的管理式均值回归，央行中间价仍能有效控制节奏\",\"type\":\"J\",\"v\":1}"
+}
