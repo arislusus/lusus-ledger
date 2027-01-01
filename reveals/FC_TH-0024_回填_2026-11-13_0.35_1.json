@@ -1,0 +1,6 @@
+{
+ "seq": 439,
+ "item": "FC:TH-0024:回填:2026-11-13:0.35#1",
+ "leaf": "2a670909b64c9e680c6388046bd9d9ccc41a71dcda4898a4328e02c9d261dd85",
+ "payload": "{\"at\":\"2026-11-13\",\"interim_seen\":0,\"item\":\"FC:TH-0024:回填:2026-11-13:0.35#1\",\"note\":\"回填：Opus 40%、Sonnet 30%，取平均\",\"p_pass\":0.35,\"salt\":\"1b59f1cf1d4ea2c52de8afc5be1bedc9\",\"src\":\"回填\",\"th_id\":\"TH-0024\",\"type\":\"FC\",\"v\":1}"
+}
